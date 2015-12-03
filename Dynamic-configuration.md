@@ -15,9 +15,9 @@ without the ``.script`` extension. Otherwise, ``[]``.
 2. ``SCRIPT`` - filename of the script being evaluated
 
 In all cases, the data returned by the script, that is the last thing evaluated in the file,  
-must be data in the same format as the original non-script file. For example, if I have  
-``rebar.config.script`` that script must return rebar configuration data, if it is an  
-``<app-name>.app.src.script`` it must return data in the Application Metadata Format.
+must be data in the same format as the original non-script file. For example, if I have 
+rebar.config.script, that script must return rebar configuration data. If it is 
+an <app-name>.app.src.script, it must return data in the [Application Metadata Format](http://www.erlang.org/doc/man/app.html).
 
 ### Simple Example
 
